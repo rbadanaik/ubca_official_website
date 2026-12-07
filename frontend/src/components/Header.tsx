@@ -2,10 +2,9 @@ import { useState } from 'react';
 
 interface HeaderProps {
   onNavigate?: (section: string) => void;
-  onShowAdmin?: () => void;
 }
 
-export function Header({ onNavigate, onShowAdmin }: HeaderProps) {
+export function Header({ onNavigate }: HeaderProps) {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const navItems = [
@@ -79,13 +78,6 @@ export function Header({ onNavigate, onShowAdmin }: HeaderProps) {
               {item.label}
             </a>
           ))}
-          {/* <button 
-            className="nav-item admin-btn"
-            onClick={onShowAdmin}
-            title="Admin access"
-          >
-            ⚙️
-          </button> */}
         </nav>
       </header>
     </>

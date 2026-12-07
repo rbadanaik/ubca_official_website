@@ -241,12 +241,7 @@ body, #root {
   color: var(--primary-dark);
 }
 
-.admin-btn {
-  margin-left: auto;
-  color: var(--accent-yellow);
-  font-weight: 700;
-  background: rgba(255, 215, 0, 0.1);
-}
+
 
 /* ===========================
    HERO SECTION
@@ -1033,10 +1028,6 @@ body, #root {
   .nav-item {
     width: 100%;
     text-align: left;
-  }
-
-  .admin-btn {
-    margin-left: 0;
   }
 
   .hero-title {

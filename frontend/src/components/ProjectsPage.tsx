@@ -2,10 +2,10 @@ import { ubcaContent } from '../data/ubcaContent';
 import { Footer } from './Footer';
 import { Header } from './Header';
 
-export function ProjectsPage({ onShowAdmin, onNavigate }: { onShowAdmin?: () => void; onNavigate?: (page: string) => void }) {
+export function ProjectsPage({ onNavigate }: { onNavigate?: (page: string) => void }) {
   return (
     <div className="website-container">
-      <Header onShowAdmin={onShowAdmin} onNavigate={onNavigate} />
+      <Header onNavigate={onNavigate} />
       
       {/* Page Banner */}
       <div style={{

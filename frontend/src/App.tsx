@@ -62,7 +62,6 @@ export default function App() {
     // Render the appropriate page based on currentPage
     const renderPage = () => {
       const pageProps = {
-        onShowAdmin: () => setShowHome(false),
         onNavigate: handleNavigate,
       };
 

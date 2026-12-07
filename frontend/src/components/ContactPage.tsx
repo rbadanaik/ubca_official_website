@@ -2,13 +2,13 @@ import { ubcaContent } from '../data/ubcaContent';
 import { Footer } from './Footer';
 import { Header } from './Header';
 
-export function ContactPage({ onShowAdmin, onNavigate }: { onShowAdmin?: () => void; onNavigate?: (page: string) => void }) {
+export function ContactPage({ onNavigate }: { onNavigate?: (page: string) => void }) {
   const registeredOffice = ubcaContent.contact.registeredOffice;
   const administrativeOffice = ubcaContent.contact.administrativeOffice;
 
   return (
     <div className="website-container">
-      <Header onShowAdmin={onShowAdmin} onNavigate={onNavigate} />
+      <Header onNavigate={onNavigate} />
       
       {/* Page Banner */}
       <div style={{

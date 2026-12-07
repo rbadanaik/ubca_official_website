@@ -2,7 +2,7 @@ import { ubcaContent } from '../data/ubcaContent';
 import { Footer } from './Footer';
 import { Header } from './Header';
 
-export function MinistriesPage({ onShowAdmin, onNavigate }: { onShowAdmin?: () => void; onNavigate?: (page: string) => void }) {
+export function MinistriesPage({ onNavigate }: { onNavigate?: (page: string) => void }) {
   const ministries = [
     ubcaContent.ministries.youthMinistry,
     ubcaContent.ministries.sundaySchoolMinistry,
@@ -12,7 +12,7 @@ export function MinistriesPage({ onShowAdmin, onNavigate }: { onShowAdmin?: () =
 
   return (
     <div className="website-container">
-      <Header onShowAdmin={onShowAdmin} onNavigate={onNavigate} />
+      <Header onNavigate={onNavigate} />
       
       {/* Page Banner */}
       <div style={{
