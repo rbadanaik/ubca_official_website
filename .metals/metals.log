@@ -479,3 +479,62 @@ INFO: Unsupported notification method: $/setTrace
 Dec 07, 2026 5:09:18 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
 INFO: Unsupported notification method: $/setTrace
 2026.12.07 17:13:48 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/UbcaManagementApplication.java. Using fallback presentation compiler.
+2026.12.07 17:20:36 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/entity/WebsiteSettings.java. Using fallback presentation compiler.
+2026.12.07 17:20:36 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/entity/LeadershipMessage.java. Using fallback presentation compiler.
+2026.12.07 17:20:36 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/entity/PublicPage.java. Using fallback presentation compiler.
+2026.12.07 17:20:36 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/entity/MissionInitiative.java. Using fallback presentation compiler.
+2026.12.07 17:20:36 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/entity/PublicResource.java. Using fallback presentation compiler.
+2026.12.07 17:20:36 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/repository/LeadershipMessageRepository.java. Using fallback presentation compiler.
+2026.12.07 17:20:36 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/repository/PublicPageRepository.java. Using fallback presentation compiler.
+2026.12.07 17:20:36 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/repository/MissionInitiativeRepository.java. Using fallback presentation compiler.
+2026.12.07 17:20:36 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/repository/PublicResourceRepository.java. Using fallback presentation compiler.
+2026.12.07 17:20:36 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/repository/WebsiteSettingsRepository.java. Using fallback presentation compiler.
+2026.12.07 17:20:36 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/AdminWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:20:53 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:20:54 WARN  no build target for: /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java
+Dec 07, 2026 5:20:54 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 189
+2026.12.07 17:20:54 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:20:54 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:20:54 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+Dec 07, 2026 5:20:54 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 192
+2026.12.07 17:20:54 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:20:55 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:20:59 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:20:59 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+Dec 07, 2026 5:21:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 200
+2026.12.07 17:21:36 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:21:40 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:21:46 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/service/PublicWebsiteService.java. Using fallback presentation compiler.
+2026.12.07 17:21:46 WARN  no build target for: /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/service/PublicWebsiteService.java
+2026.12.07 17:21:46 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:21:46 WARN  Running javac-semanticdb failed for file:///Users/rbadanaik/workspace/personal/UBCA%20Project/ubca-management-system/backend/src/main/java/com/ubca/management/service/PublicWebsiteService.java. Output:
+
+2026.12.07 17:21:47 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:22:03 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/service/PublicWebsiteService.java. Using fallback presentation compiler.
+2026.12.07 17:22:03 WARN  no build target for: /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/service/PublicWebsiteService.java
+2026.12.07 17:22:03 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:22:03 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/service/PublicWebsiteService.java. Using fallback presentation compiler.
+2026.12.07 17:22:03 WARN  no build target for: /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/service/PublicWebsiteService.java
+2026.12.07 17:22:04 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:22:03 WARN  Running javac-semanticdb failed for file:///Users/rbadanaik/workspace/personal/UBCA%20Project/ubca-management-system/backend/src/main/java/com/ubca/management/service/PublicWebsiteService.java. Output:
+
+2026.12.07 17:22:06 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/service/PublicWebsiteService.java. Using fallback presentation compiler.
+2026.12.07 17:22:06 WARN  no build target for: /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/service/PublicWebsiteService.java
+2026.12.07 17:22:06 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:22:07 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:22:29 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:22:33 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:22:37 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:23:03 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:23:19 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:23:19 WARN  no build target for: /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java
+2026.12.07 17:23:19 WARN  Running javac-semanticdb failed for file:///Users/rbadanaik/workspace/personal/UBCA%20Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Output:
+
+2026.12.07 17:24:24 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:24:24 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Using fallback presentation compiler.
+2026.12.07 17:24:24 WARN  no build target for: /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java
+2026.12.07 17:24:24 WARN  Running javac-semanticdb failed for file:///Users/rbadanaik/workspace/personal/UBCA%20Project/ubca-management-system/backend/src/main/java/com/ubca/management/controller/PublicWebsiteController.java. Output:
+

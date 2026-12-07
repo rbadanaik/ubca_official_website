@@ -12,78 +12,38 @@ import com.ubca.management.entity.Church;
 import com.ubca.management.entity.ContactSubmission;
 import com.ubca.management.entity.GalleryAlbum;
 import com.ubca.management.entity.GalleryMedia;
-import com.ubca.management.entity.LeadershipMessage;
 import com.ubca.management.entity.Ministry;
-import com.ubca.management.entity.MissionInitiative;
 import com.ubca.management.entity.Project;
-import com.ubca.management.entity.PublicPage;
-import com.ubca.management.entity.PublicResource;
-import com.ubca.management.entity.WebsiteSettings;
 import com.ubca.management.repository.ChurchRepository;
 import com.ubca.management.repository.ContactSubmissionRepository;
 import com.ubca.management.repository.GalleryAlbumRepository;
 import com.ubca.management.repository.GalleryMediaRepository;
-import com.ubca.management.repository.LeadershipMessageRepository;
 import com.ubca.management.repository.MinistryRepository;
-import com.ubca.management.repository.MissionInitiativeRepository;
 import com.ubca.management.repository.ProjectRepository;
-import com.ubca.management.repository.PublicPageRepository;
-import com.ubca.management.repository.PublicResourceRepository;
-import com.ubca.management.repository.WebsiteSettingsRepository;
 
 @Service
 public class PublicWebsiteService {
     
-    private final WebsiteSettingsRepository websiteSettingsRepo;
-    private final LeadershipMessageRepository leadershipMessageRepo;
-    private final PublicPageRepository publicPageRepo;
     private final ChurchRepository churchRepo;
     private final MinistryRepository ministryRepo;
     private final ProjectRepository projectRepo;
-    private final MissionInitiativeRepository missionRepo;
-    private final PublicResourceRepository resourceRepo;
     private final GalleryAlbumRepository albumRepo;
     private final GalleryMediaRepository mediaRepo;
     private final ContactSubmissionRepository contactRepo;
 
     public PublicWebsiteService(
-            WebsiteSettingsRepository websiteSettingsRepo,
-            LeadershipMessageRepository leadershipMessageRepo,
-            PublicPageRepository publicPageRepo,
             ChurchRepository churchRepo,
             MinistryRepository ministryRepo,
             ProjectRepository projectRepo,
-            MissionInitiativeRepository missionRepo,
-            PublicResourceRepository resourceRepo,
             GalleryAlbumRepository albumRepo,
             GalleryMediaRepository mediaRepo,
             ContactSubmissionRepository contactRepo) {
-        this.websiteSettingsRepo = websiteSettingsRepo;
-        this.leadershipMessageRepo = leadershipMessageRepo;
-        this.publicPageRepo = publicPageRepo;
         this.churchRepo = churchRepo;
         this.ministryRepo = ministryRepo;
         this.projectRepo = projectRepo;
-        this.missionRepo = missionRepo;
-        this.resourceRepo = resourceRepo;
         this.albumRepo = albumRepo;
         this.mediaRepo = mediaRepo;
         this.contactRepo = contactRepo;
-    }
-
-    // Website Settings
-    public Optional<WebsiteSettings> getWebsiteSettings() {
-        return websiteSettingsRepo.findFirstByOrderByCreatedAtAsc();
-    }
-
-    // Leadership Messages
-    public List<LeadershipMessage> getPublishedMessages() {
-        return leadershipMessageRepo.findPublishedMessages(LocalDateTime.now());
-    }
-
-    // Public Pages
-    public Optional<PublicPage> getPublicPageBySlug(String slug) {
-        return publicPageRepo.findBySlugAndIsPublishedTrue(slug);
     }
 
     // Churches
@@ -114,20 +74,6 @@ public class PublicWebsiteService {
 
     public List<Project> getPublishedProjects() {
         return projectRepo.findByIsPublishedTrueOrderByCreatedAtDesc();
-    }
-
-    // Mission Initiative
-    public Optional<MissionInitiative> getPublishedMission() {
-        return missionRepo.findByIsPublishedTrue();
-    }
-
-    // Public Resources
-    public Page<PublicResource> getPublishedResourcesByCategory(PublicResource.ResourceCategory category, Pageable pageable) {
-        return resourceRepo.findByIsPublishedTrueAndCategoryOrderByPublicationDateDesc(category, pageable);
-    }
-
-    public Page<PublicResource> getPublishedResources(Pageable pageable) {
-        return resourceRepo.findByIsPublishedTrueOrderByPublicationDateDesc(pageable);
     }
 
     // Gallery Albums
