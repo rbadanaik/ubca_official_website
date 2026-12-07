@@ -38,63 +38,87 @@ Ensure you have these installed:
 
 ---
 
-## 🚀 Quick Start (One Command)
+## 🚀 Quick Start - Service Manager Script
+
+The easiest way to manage your application is using the `ubca-manage.sh` script:
+
+### **Start Everything**
+```bash
+./ubca-manage.sh start-all
+```
+
+This will start:
+- ✅ Backend (Java Spring Boot) on port 8080
+- ✅ Frontend (React + Vite) on port 5173
+- ✅ Database (H2 file-based)
+
+**After running**, open your browser and visit: **http://localhost:5173**
+
+---
+
+## 📜 Service Manager Commands
 
 ```bash
-# From project root directory
-chmod +x START.sh && ./START.sh
+# Start/Stop Services
+./ubca-manage.sh start-all        # Start Backend + Frontend + Database
+./ubca-manage.sh stop-all         # Stop all services
+./ubca-manage.sh start-be         # Start Backend only
+./ubca-manage.sh stop-be          # Stop Backend only
+./ubca-manage.sh start-fe         # Start Frontend only
+./ubca-manage.sh stop-fe          # Stop Frontend only
+
+# Utility Commands
+./ubca-manage.sh status           # Check status of all services
+./ubca-manage.sh logs-be          # View Backend logs (live)
+./ubca-manage.sh logs-fe          # View Frontend logs (live)
+./ubca-manage.sh clean-db         # Clean/reset database
+./ubca-manage.sh rebuild-be       # Rebuild Backend JAR
 ```
 
-This will:
-1. ✅ Verify Java 21
-2. ✅ Clean previous database
-3. ✅ Build backend JAR
-4. ✅ Start backend on port 8080
-5. ✅ Install frontend dependencies
-6. ✅ Start frontend dev server on port 5173
-
-**After running**, access:
-mvn spring-boot:run
-```
-Wait for the message: `Tomcat started on port(s): 8080` and `Started UbcaManagementApplication`
-
-### **Terminal 2: Start Frontend**
+### **Example Usage**
 ```bash
-cd /Users/rbadanaik/workspace/personal/UBCA\ Project/ubca-management-system/frontend
+# Start application
+./ubca-manage.sh start-all
 
-# Install dependencies (first time only)
-npm install
+# Check if services are running
+./ubca-manage.sh status
 
-# Start the development server
-npm run dev
+# View backend logs in real-time
+./ubca-manage.sh logs-be
+
+# Stop everything when done
+./ubca-manage.sh stop-all
 ```
-Wait for the message: `VITE v5.4.21  ready in X ms` with `➜  Local:   http://localhost:5173/`
 
 ---
 
 ## ✅ Verify Everything Works
 
+### **Check Status**
+```bash
+./ubca-manage.sh status
+```
+
 ### **Check Backend Health**
 ```bash
-curl http://localhost:8080/actuator/health
+curl http://localhost:8080/api/v1/public/health | jq .
 ```
-Expected response: `{"status":"UP"}`
+Expected response: `{"message":"UBCA Public API is running","status":"UP"}`
 
 ### **Check Frontend**
-Open your browser and visit: `http://localhost:5173`
+Open your browser and visit: **http://localhost:5173**
 
 ---
 
 ## 🛑 Stopping Services
 
-### **Stop Frontend (Terminal 2)**
 ```bash
-# Press Ctrl+C in the frontend terminal
-```
+# Stop all services
+./ubca-manage.sh stop-all
 
-### **Stop Backend (Terminal 1)**
-```bash
-# Press Ctrl+C in the backend terminal
+# Or stop individually
+./ubca-manage.sh stop-be   # Stop Backend
+./ubca-manage.sh stop-fe   # Stop Frontend
 ```
 
 ---

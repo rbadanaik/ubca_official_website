@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { AboutPage } from './components/AboutPage';
 import { ChurchesPage } from './components/ChurchesPage';
 import { ContactPage } from './components/ContactPage';
@@ -29,24 +29,9 @@ type Dashboard = {
 type PageType = 'home' | 'about' | 'churches' | 'ministries' | 'projects' | 'mission' | 'events' | 'resources' | 'gallery' | 'contact'
 
 export default function App() {
-  const [dashboard, setDashboard] = useState<Dashboard | null>(null)
-  const [error, setError] = useState('')
   const [language, setLanguage] = useState<'en' | 'or'>('en')
   const [showHome, setShowHome] = useState(true)
   const [currentPage, setCurrentPage] = useState<PageType>('home')
-
-  useEffect(() => {
-    fetch('/api/v1/demo/dashboard')
-      .then(async (response) => {
-        if (!response.ok) throw new Error(`Backend returned ${response.status}`)
-        return response.json() as Promise<Dashboard>
-      })
-      .then(setDashboard)
-      .catch((cause: Error) => setError(cause.message))
-  }, [])
-
-  if (error) return <main className="loading"><strong>Unable to load sample data</strong><span>{error}</span></main>
-  if (!dashboard) return <main className="loading"><strong>Loading UBCA sample data…</strong></main>
 
   // Show public website or admin dashboard
   if (showHome) {

@@ -1,61 +1,9 @@
-import { useEffect, useState } from 'react';
-import { apiClient, LeadershipMessage, Ministry, Project, WebsiteSettings } from '../api/client';
 import { ubcaContent } from '../data/ubcaContent';
 import { Footer } from './Footer';
 import { Header } from './Header';
 import { HeroSection } from './HeroSection';
 
 export function Home({ onShowAdmin, onNavigate }: { onShowAdmin?: () => void; onNavigate?: (page: string) => void }) {
-  const [settings, setSettings] = useState<WebsiteSettings | null>(null);
-  const [ministries, setMinistries] = useState<Ministry[]>([]);
-  const [projects, setProjects] = useState<Project[]>([]);
-  const [messages, setMessages] = useState<LeadershipMessage[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
-
-  useEffect(() => {
-    async function loadHomeData() {
-      try {
-        setLoading(true);
-        const [settingsData, ministriesData, projectsData, messagesData] = await Promise.all([
-          apiClient.getSettings(),
-          apiClient.getMinistries(),
-          apiClient.getProjects(),
-          apiClient.getMessages(),
-        ]);
-
-        setSettings(settingsData);
-        setMinistries(ministriesData);
-        setProjects(projectsData);
-        setMessages(messagesData);
-      } catch (err) {
-        setError(err instanceof Error ? err.message : 'Failed to load data');
-      } finally {
-        setLoading(false);
-      }
-    }
-
-    loadHomeData();
-  }, []);
-
-  if (loading) {
-    return (
-      <div className="loading-container">
-        <div className="loading-spinner"></div>
-        <p>Loading UBCA Website...</p>
-      </div>
-    );
-  }
-
-  if (error) {
-    return (
-      <div className="error-container">
-        <h2>Error Loading Website</h2>
-        <p>{error}</p>
-        <p>Please check that the backend server is running on http://localhost:8080</p>
-      </div>
-    );
-  }
 
   // Prepare events data
   const upcomingEvents = [
@@ -319,8 +267,8 @@ export function Home({ onShowAdmin, onNavigate }: { onShowAdmin?: () => void; on
 
       {/* Footer */}
       <Footer 
-        phoneNumber={settings?.phoneNumber}
-        email={settings?.emailAddress}
+        phoneNumber={ubcaContent.contact.registeredOffice.phones[0]}
+        email={ubcaContent.contact.registeredOffice.email}
       />
     </div>
   );
