@@ -478,3 +478,4 @@ Dec 07, 2026 4:53:00 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notif
 INFO: Unsupported notification method: $/setTrace
 Dec 07, 2026 5:09:18 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
 INFO: Unsupported notification method: $/setTrace
+2026.12.07 17:13:48 INFO  no build target found for /Users/rbadanaik/workspace/personal/UBCA Project/ubca-management-system/backend/src/main/java/com/ubca/management/UbcaManagementApplication.java. Using fallback presentation compiler.

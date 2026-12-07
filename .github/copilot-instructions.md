@@ -1,27 +1,32 @@
-# UBCA Workspace Instructions
+# UBCA Public Website – Workspace Instructions
 
-## Source of truth
+## Overview
 
-- Preserve existing UBCA prompt-pack files and approved `docs/` decisions.
-- Implement only the approved POC scope; do not add excluded or deferred features.
-- Work incrementally and report files changed, behavior added, tests run/results, migrations/configuration impact, security implications, and remaining work.
+UBCA Management System contains a **public-facing website** built with:
+- **Backend**: Java 21 + Spring Boot 3.5.7 (Content Management APIs at `/api/v1/public/**`)
+- **Frontend**: React 18 + TypeScript 5.5 + Vite 5.4 (10 website pages)
+- **Database**: H2 file-based with Flyway migrations
+- **Deployment**: Docker Compose for local development
 
-## Selected POC decisions
+## Architecture
 
-- Modular monolith: Java 21/Spring Boot backend, React/TypeScript/Vite frontend, PostgreSQL.
-- Local development only; no paid cloud resources or external notification providers.
-- Local credential authentication with secure password hashing; no hardcoded credentials.
-- Admin-only announcement and event management.
-- Association-level instances for Mandali, Youth, Sundayschool, and Mahila Samilani.
-- Leadership positions are optional with at most one active holder per position/scope; preserve appointment history.
-- Finance module is deferred; do not add finance entities, UI, APIs, or migrations.
-- English/Odia localization is required; official names and religious terminology are not machine-translated.
-- No District/Region hierarchy, family/relationship management, general member registry, membership lifecycle, full accounting, event ticketing, or native mobile apps.
+**Frontend (port 5173)**:
+- 10 website pages: Home, About, Churches, Ministries, Projects, Mission, Events, Resources, Gallery, Contact
+- Single content source: `src/data/ubcaContent.ts` (652 lines)
+- Navigation via App.tsx state management
+- Responsive layouts: 4 cols (desktop) → 2 cols (tablet) → 1 col (mobile)
 
-## Engineering rules
+**Backend (port 8080)**:
+- Public APIs: `/api/v1/public/**` for website data
+- Admin APIs: `/api/v1/admin/**` for content management (requires HttpBasic auth: admin:admin)
+- Database: H2 at `~/.ubca/ubca` with schema migrations
 
-- Enforce authorization in backend/API/service code; UI hiding is not authorization.
-- Use migrations for schema changes, precise decimal values when finance is later enabled, and Unicode-safe text fields.
-- Keep secrets in environment variables and placeholder-only `.env.example` files.
-- Add tests alongside implementation and never claim an unrun test passes.
-- Prefer one buildable, runnable local setup with Docker Compose and minimal infrastructure.
+## Development Rules
+
+- **Frontend data**: Prioritize `src/data/ubcaContent.ts` as single source of truth
+- **Backend changes**: Backend content APIs support frontend; keep authorization in Java service layer
+- **Localization**: English and Odia text – no machine translation for official names or religious terminology
+- **Configuration**: Use environment variables for secrets; `.env.example` placeholder-only
+- **Dependencies**: Add only public website–related packages
+- **Testing**: Test alongside implementation; never skip unrun tests
+- **Responsive design**: Verify layouts at 1024px, 768px, 480px breakpoints
