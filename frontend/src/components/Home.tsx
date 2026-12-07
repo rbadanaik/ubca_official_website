@@ -58,7 +58,7 @@ export function Home({ onNavigate }: { onNavigate?: (page: string) => void }) {
   return (
     <div className="website-container">
       <Header onNavigate={onNavigate} />
-      
+
       {/* Hero Section */}
       <HeroSection onKnowMore={() => {
         const element = document.getElementById('about');
@@ -72,7 +72,7 @@ export function Home({ onNavigate }: { onNavigate?: (page: string) => void }) {
           <section className="section-box">
             <h2 className="section-box-title">About UBCA</h2>
             <div className="about-content-wrapper">
-              <img src="/ubca-office.jpeg" alt="UBCA Office and Members" className="about-image"/>
+              <img src="/ubca-office.jpeg" alt="UBCA Office and Members" className="about-image" />
               <div className="about-text">
                 <p className="section-box-subtitle">
                   Utkal Baptist Churches Association (UBCA) is a fellowship of 35 mainline churches and over 100 branch churches.
@@ -87,18 +87,17 @@ export function Home({ onNavigate }: { onNavigate?: (page: string) => void }) {
             </div>
           </section>
         </div>
-
         {/* Our Vision */}
-        <div className="content-grid-item">
+        {/* <div className="content-grid-item">
           <section className="section-box vision-box">
             <h2 className="section-box-title">Our Vision</h2>
             <p className="vision-text">
-              "To see vibrant churches,<br />
+              "To build a spiritually strong, united, and mission-oriented Baptist fellowship that transforms lives and communities through the love of Jesus Christ.<br />
               <strong>transformed lives</strong> and<br />
               <strong>a Christ-centered society<br />in Odisha</strong>"
             </p>
           </section>
-        </div>
+        </div> */}
 
         {/* Upcoming Events */}
         <div className="content-grid-item events-box-container">
@@ -144,7 +143,7 @@ export function Home({ onNavigate }: { onNavigate?: (page: string) => void }) {
       </div>
 
       {/* Ministries Section - Link to Ministries Page */}
-      <section id="ministries" className="full-width-section">
+      {/* <section id="ministries" className="full-width-section">
         <div className="section-header">
           <h2>Ministries</h2>
         </div>
@@ -183,10 +182,10 @@ export function Home({ onNavigate }: { onNavigate?: (page: string) => void }) {
             View All Ministries →
           </button>
         </div>
-      </section>
+      </section> */}
 
       {/* Projects Section - Link to Projects Page */}
-      <section id="projects" className="full-width-section">
+      {/* <section id="projects" className="full-width-section">
         <div className="section-header">
           <h2>Projects</h2>
         </div>
@@ -211,7 +210,7 @@ export function Home({ onNavigate }: { onNavigate?: (page: string) => void }) {
             View All Projects →
           </button>
         </div>
-      </section>
+      </section> */}
 
       {/* Leadership Messages */}
       <section className="full-width-section messages-section">
@@ -256,17 +255,17 @@ export function Home({ onNavigate }: { onNavigate?: (page: string) => void }) {
       </section>
 
       {/* Mission Statement Section */}
-      <section className="full-width-section mission-statement-section" style={{ backgroundColor: '#f5f5f5' }}>
+      {/* <section className="full-width-section mission-statement-section" style={{ backgroundColor: '#f5f5f5' }}>
         <div className="section-header" style={{ maxWidth: '1900px', marginLeft: 'auto', marginRight: 'auto', padding: '50px 20px' }}>
           <h2>Our Mission</h2>
           <p style={{ fontSize: '16px', lineHeight: '1.8', marginTop: '20px', maxWidth: '900px', marginLeft: 'auto', marginRight: 'auto', color: '#333' }}>
             {ubcaContent.home.missionStatement}
           </p>
         </div>
-      </section>
+      </section> */}
 
       {/* Footer */}
-      <Footer 
+      <Footer
         phoneNumber={ubcaContent.contact.registeredOffice.phones[0]}
         email={ubcaContent.contact.registeredOffice.email}
       />
