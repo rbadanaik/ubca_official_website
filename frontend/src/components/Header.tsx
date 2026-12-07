@@ -79,13 +79,13 @@ export function Header({ onNavigate, onShowAdmin }: HeaderProps) {
               {item.label}
             </a>
           ))}
-          <button 
+          {/* <button 
             className="nav-item admin-btn"
             onClick={onShowAdmin}
             title="Admin access"
           >
             ⚙️
-          </button>
+          </button> */}
         </nav>
       </header>
     </>
